@@ -1,0 +1,528 @@
+2026-02-02T00:03:38.178+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : Starting JavaReactDashBoardApplication using Java 17.0.11 with PID 15636 (D:\Java UI Repository\JavaReactDashBoard\target\classes started by O BHARGAVA REDDY in D:\Java UI Repository\JavaReactDashBoard)
+2026-02-02T00:03:38.185+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-02-02T00:03:38.273+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-02T00:03:38.274+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-02-02T00:03:39.705+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-02T00:03:39.763+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 25 ms. Found 0 JPA repository interfaces.
+2026-02-02T00:03:40.866+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-02-02T00:03:40.894+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-02T00:03:40.894+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-02-02T00:03:40.992+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2716 ms
+2026-02-02T00:03:41.272+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-02T00:03:41.632+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:dc15b9ad-1ddf-4815-b7a3-3b77706e87f9 user=SA
+2026-02-02T00:03:41.636+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-02T00:03:41.716+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-02-02T00:03:41.897+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.1.Final
+2026-02-02T00:03:43.567+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-02T00:03:43.816+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:dc15b9ad-1ddf-4815-b7a3-3b77706e87f9]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: DC15B9AD-1DDF-4815-B7A3-3B77706E87F9/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-02T00:03:44.767+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-02T00:03:44.783+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-02T00:03:44.857+05:30  WARN 15636 --- [JavaReactDashBoard] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'jrdController': Lookup method resolution failed
+2026-02-02T00:03:44.858+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-02T00:03:44.870+05:30  WARN 15636 --- [JavaReactDashBoard] [restartedMain] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-240]
+2026-02-02T00:03:44.871+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-02T00:03:44.875+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-02-02T00:03:44.879+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-02-02T00:03:44.898+05:30  INFO 15636 --- [JavaReactDashBoard] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-02-02T00:03:44.930+05:30 ERROR 15636 --- [JavaReactDashBoard] [restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'jrdController': Lookup method resolution failed
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.checkLookupMethods(AutowiredAnnotationBeanPostProcessor.java:481) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.determineCandidateConstructors(AutowiredAnnotationBeanPostProcessor.java:351) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.determineConstructorsFromBeanPostProcessors(AbstractAutowireCapableBeanFactory.java:1321) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1218) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:565) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:196) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1218) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1184) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1121) ~[spring-beans-7.0.3.jar:7.0.3]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:993) ~[spring-context-7.0.3.jar:7.0.3]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:620) ~[spring-context-7.0.3.jar:7.0.3]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143) ~[spring-boot-web-server-4.0.2.jar:4.0.2]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:756) ~[spring-boot-4.0.2.jar:4.0.2]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:445) ~[spring-boot-4.0.2.jar:4.0.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321) ~[spring-boot-4.0.2.jar:4.0.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1365) ~[spring-boot-4.0.2.jar:4.0.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.0.2.jar:4.0.2]
+	at com.jrd.JavaReactDashBoardApplication.main(JavaReactDashBoardApplication.java:10) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:52) ~[spring-boot-devtools-4.0.2.jar:4.0.2]
+Caused by: java.lang.IllegalStateException: Failed to introspect Class [com.jrd.controller.JrdController] from ClassLoader [org.springframework.boot.devtools.restart.classloader.RestartClassLoader@ca09213]
+	at org.springframework.util.ReflectionUtils.getDeclaredMethods(ReflectionUtils.java:483) ~[spring-core-7.0.3.jar:7.0.3]
+	at org.springframework.util.ReflectionUtils.doWithLocalMethods(ReflectionUtils.java:320) ~[spring-core-7.0.3.jar:7.0.3]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.checkLookupMethods(AutowiredAnnotationBeanPostProcessor.java:459) ~[spring-beans-7.0.3.jar:7.0.3]
+	... 26 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: com/jrd/entities/Sales
+	at java.base/java.lang.Class.getDeclaredMethods0(Native Method) ~[na:na]
+	at java.base/java.lang.Class.privateGetDeclaredMethods(Class.java:3402) ~[na:na]
+	at java.base/java.lang.Class.getDeclaredMethods(Class.java:2504) ~[na:na]
+	at org.springframework.util.ReflectionUtils.getDeclaredMethods(ReflectionUtils.java:465) ~[spring-core-7.0.3.jar:7.0.3]
+	... 28 common frames omitted
+Caused by: java.lang.ClassNotFoundException: com.jrd.entities.Sales
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641) ~[na:na]
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188) ~[na:na]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:520) ~[na:na]
+	at java.base/java.lang.Class.forName0(Native Method) ~[na:na]
+	at java.base/java.lang.Class.forName(Class.java:467) ~[na:na]
+	at org.springframework.boot.devtools.restart.classloader.RestartClassLoader.loadClass(RestartClassLoader.java:123) ~[spring-boot-devtools-4.0.2.jar:4.0.2]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:520) ~[na:na]
+	... 32 common frames omitted
+
+2026-02-02T00:06:34.933+05:30  INFO 18480 --- [JavaReactDashBoard] [main] c.j.JavaReactDashBoardApplicationTests   : Starting JavaReactDashBoardApplicationTests using Java 17.0.11 with PID 18480 (started by O BHARGAVA REDDY in D:\Java UI Repository\JavaReactDashBoard)
+2026-02-02T00:06:34.937+05:30  INFO 18480 --- [JavaReactDashBoard] [main] c.j.JavaReactDashBoardApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2026-02-02T00:06:35.912+05:30  INFO 18480 --- [JavaReactDashBoard] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-02T00:06:35.942+05:30  INFO 18480 --- [JavaReactDashBoard] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 16 ms. Found 0 JPA repository interfaces.
+2026-02-02T00:06:36.496+05:30  INFO 18480 --- [JavaReactDashBoard] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-02T00:06:36.771+05:30  INFO 18480 --- [JavaReactDashBoard] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:5da30c22-66e6-4761-b90a-637d27718b33 user=SA
+2026-02-02T00:06:36.774+05:30  INFO 18480 --- [JavaReactDashBoard] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-02T00:06:36.841+05:30  INFO 18480 --- [JavaReactDashBoard] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-02-02T00:06:36.938+05:30  INFO 18480 --- [JavaReactDashBoard] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.1.Final
+2026-02-02T00:06:37.746+05:30  INFO 18480 --- [JavaReactDashBoard] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-02T00:06:37.956+05:30  INFO 18480 --- [JavaReactDashBoard] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:5da30c22-66e6-4761-b90a-637d27718b33]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: 5DA30C22-66E6-4761-B90A-637D27718B33/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-02T00:06:38.445+05:30  INFO 18480 --- [JavaReactDashBoard] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-02T00:06:38.454+05:30  INFO 18480 --- [JavaReactDashBoard] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-02T00:06:38.633+05:30  WARN 18480 --- [JavaReactDashBoard] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-02T00:06:39.341+05:30  INFO 18480 --- [JavaReactDashBoard] [main] c.j.JavaReactDashBoardApplicationTests   : Started JavaReactDashBoardApplicationTests in 4.883 seconds (process running for 6.694)
+2026-02-02T00:06:40.112+05:30  INFO 18480 --- [JavaReactDashBoard] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-02T00:06:40.116+05:30  INFO 18480 --- [JavaReactDashBoard] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-02T00:06:40.120+05:30  INFO 18480 --- [JavaReactDashBoard] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-02-02T00:07:07.319+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : Starting JavaReactDashBoardApplication using Java 17.0.11 with PID 9640 (D:\Java UI Repository\JavaReactDashBoard\target\classes started by O BHARGAVA REDDY in D:\Java UI Repository\JavaReactDashBoard)
+2026-02-02T00:07:07.326+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-02-02T00:07:07.420+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-02T00:07:07.422+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-02-02T00:07:08.280+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-02T00:07:08.311+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 14 ms. Found 0 JPA repository interfaces.
+2026-02-02T00:07:08.993+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-02-02T00:07:09.006+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-02T00:07:09.006+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-02-02T00:07:09.064+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1641 ms
+2026-02-02T00:07:09.241+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-02T00:07:09.469+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:2e4d3615-655a-47ea-bde0-cf5bed5bf1ae user=SA
+2026-02-02T00:07:09.472+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-02T00:07:09.525+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-02-02T00:07:09.597+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.1.Final
+2026-02-02T00:07:10.364+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-02T00:07:10.498+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:2e4d3615-655a-47ea-bde0-cf5bed5bf1ae]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: 2E4D3615-655A-47EA-BDE0-CF5BED5BF1AE/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-02T00:07:11.100+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-02T00:07:11.112+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-02T00:07:11.198+05:30  WARN 9640 --- [JavaReactDashBoard] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-02T00:07:11.636+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:2e4d3615-655a-47ea-bde0-cf5bed5bf1ae'
+2026-02-02T00:07:11.734+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/api'
+2026-02-02T00:07:11.743+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : Started JavaReactDashBoardApplication in 5.167 seconds (process running for 6.656)
+2026-02-02T00:10:49.295+05:30  INFO 9640 --- [JavaReactDashBoard] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-02T00:10:49.296+05:30  INFO 9640 --- [JavaReactDashBoard] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-02-02T00:10:49.298+05:30  INFO 9640 --- [JavaReactDashBoard] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-02-02T00:11:00.335+05:30  INFO 9640 --- [JavaReactDashBoard] [http-nio-8080-exec-3] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:11:00.335+05:30  INFO 9640 --- [JavaReactDashBoard] [http-nio-8080-exec-3] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:12:35.004+05:30  INFO 9640 --- [JavaReactDashBoard] [http-nio-8080-exec-6] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:12:35.004+05:30  INFO 9640 --- [JavaReactDashBoard] [http-nio-8080-exec-6] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:29:24.937+05:30  WARN 9640 --- [JavaReactDashBoard] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m15s264ms272µs500ns).
+2026-02-02T00:29:44.980+05:30  INFO 9640 --- [JavaReactDashBoard] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
+2026-02-02T00:29:44.988+05:30  INFO 9640 --- [JavaReactDashBoard] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-02T00:29:45.161+05:30  INFO 9640 --- [JavaReactDashBoard] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-02-02T00:29:45.169+05:30  INFO 9640 --- [JavaReactDashBoard] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-02T00:29:45.179+05:30  WARN 9640 --- [JavaReactDashBoard] [Thread-1] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-240]
+2026-02-02T00:29:45.180+05:30  INFO 9640 --- [JavaReactDashBoard] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-02T00:29:45.184+05:30  INFO 9640 --- [JavaReactDashBoard] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-02-02T00:29:45.327+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : Starting JavaReactDashBoardApplication using Java 17.0.11 with PID 9640 (D:\Java UI Repository\JavaReactDashBoard\target\classes started by O BHARGAVA REDDY in D:\Java UI Repository\JavaReactDashBoard)
+2026-02-02T00:29:45.327+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-02-02T00:29:45.600+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-02T00:29:45.608+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 4 ms. Found 0 JPA repository interfaces.
+2026-02-02T00:29:45.750+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-02-02T00:29:45.751+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-02T00:29:45.752+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-02-02T00:29:45.784+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 452 ms
+2026-02-02T00:29:45.853+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-02-02T00:29:45.856+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:b5e94963-6460-44bf-8b53-f2eef880515f user=SA
+2026-02-02T00:29:45.858+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-02-02T00:29:45.860+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-02-02T00:29:45.931+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-02T00:29:45.934+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:b5e94963-6460-44bf-8b53-f2eef880515f]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: B5E94963-6460-44BF-8B53-F2EEF880515F/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-02T00:29:45.958+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-02T00:29:45.960+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-02T00:29:45.999+05:30  WARN 9640 --- [JavaReactDashBoard] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'jrdController' defined in file [D:\Java UI Repository\JavaReactDashBoard\target\classes\com\jrd\controller\JrdController.class]: Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'com.jrd.service.JrdService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+2026-02-02T00:29:46.000+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-02T00:29:46.001+05:30  WARN 9640 --- [JavaReactDashBoard] [restartedMain] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-240]
+2026-02-02T00:29:46.001+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-02-02T00:29:46.037+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-02-02T00:29:46.038+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-02-02T00:29:46.045+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-02-02T00:29:46.080+05:30 ERROR 9640 --- [JavaReactDashBoard] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 0 of constructor in com.jrd.controller.JrdController required a bean of type 'com.jrd.service.JrdService' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'com.jrd.service.JrdService' in your configuration.
+
+2026-02-02T00:29:47.551+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : Starting JavaReactDashBoardApplication using Java 17.0.11 with PID 9640 (D:\Java UI Repository\JavaReactDashBoard\target\classes started by O BHARGAVA REDDY in D:\Java UI Repository\JavaReactDashBoard)
+2026-02-02T00:29:47.551+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-02-02T00:29:47.764+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-02T00:29:47.770+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 3 ms. Found 0 JPA repository interfaces.
+2026-02-02T00:29:47.894+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-02-02T00:29:47.895+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-02T00:29:47.895+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-02-02T00:29:47.918+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 362 ms
+2026-02-02T00:29:47.965+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-02-02T00:29:47.968+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection conn13: url=jdbc:h2:mem:bbdaa539-8125-4f7b-8e5f-adc085ecd016 user=SA
+2026-02-02T00:29:47.969+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-02-02T00:29:47.971+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-02-02T00:29:48.027+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-02T00:29:48.029+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:bbdaa539-8125-4f7b-8e5f-adc085ecd016]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: BBDAA539-8125-4F7B-8E5F-ADC085ECD016/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-02T00:29:48.054+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-02T00:29:48.056+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-02T00:29:48.133+05:30  WARN 9640 --- [JavaReactDashBoard] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-02T00:29:48.285+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:bbdaa539-8125-4f7b-8e5f-adc085ecd016'
+2026-02-02T00:29:48.317+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/api'
+2026-02-02T00:29:48.322+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : Started JavaReactDashBoardApplication in 0.814 seconds (process running for 1363.236)
+2026-02-02T00:29:48.325+05:30  INFO 9640 --- [JavaReactDashBoard] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-02-02T00:30:34.769+05:30  INFO 9640 --- [JavaReactDashBoard] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-02T00:30:41.238+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : Starting JavaReactDashBoardApplication using Java 17.0.11 with PID 20964 (D:\Java UI Repository\JavaReactDashBoard\target\classes started by O BHARGAVA REDDY in D:\Java UI Repository\JavaReactDashBoard)
+2026-02-02T00:30:41.244+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-02-02T00:30:41.320+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-02T00:30:41.321+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-02-02T00:30:42.069+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-02T00:30:42.092+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 0 JPA repository interfaces.
+2026-02-02T00:30:42.714+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-02-02T00:30:42.727+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-02T00:30:42.728+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-02-02T00:30:42.800+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1479 ms
+2026-02-02T00:30:43.063+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-02T00:30:43.361+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:e1d1c40d-3208-4e0c-9113-54b2f40a6f24 user=SA
+2026-02-02T00:30:43.363+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-02T00:30:43.403+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-02-02T00:30:43.476+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.1.Final
+2026-02-02T00:30:44.235+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-02T00:30:44.388+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:e1d1c40d-3208-4e0c-9113-54b2f40a6f24]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: E1D1C40D-3208-4E0C-9113-54B2F40A6F24/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-02T00:30:44.898+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-02T00:30:44.909+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-02T00:30:45.002+05:30  WARN 20964 --- [JavaReactDashBoard] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-02T00:30:45.418+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:e1d1c40d-3208-4e0c-9113-54b2f40a6f24'
+2026-02-02T00:30:45.506+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/api'
+2026-02-02T00:30:45.515+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : Started JavaReactDashBoardApplication in 4.972 seconds (process running for 6.297)
+2026-02-02T00:30:58.437+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-02T00:30:58.437+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-02-02T00:30:58.439+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-02-02T00:30:58.544+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-2] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:30:58.544+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-2] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:16.247+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-3] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:16.249+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-3] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:17.929+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-4] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:17.929+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-4] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:19.089+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-5] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:19.090+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-5] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:20.297+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-6] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:20.298+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-6] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:33.019+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-7] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:33.020+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-7] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:34.064+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-8] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:34.064+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-8] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:35.016+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-9] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:35.016+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-9] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:35.997+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-10] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:35.997+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-10] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:36.897+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-1] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:36.897+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-1] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:37.752+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-2] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:37.753+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-2] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:38.641+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-3] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:38.641+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-3] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:39.482+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-4] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:39.482+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-4] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:40.361+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-5] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:40.361+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-5] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:41.165+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-6] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:41.165+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-6] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:41.919+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-7] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:41.920+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-7] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:42.675+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-8] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:42.676+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-8] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:44.749+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-9] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:44.750+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-9] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:45.943+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-10] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:45.944+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-10] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:48.440+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-1] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:48.441+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-1] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:49.486+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-2] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:49.486+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-2] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:50.545+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-3] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:50.545+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-3] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:51.483+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-4] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:51.484+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-4] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:52.418+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-5] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:52.419+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-5] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:53.380+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-6] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:53.380+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-6] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:54.350+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-7] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:54.350+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-7] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:55.871+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-8] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:55.871+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-8] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:57.108+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-9] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:57.108+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-9] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:31:59.209+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-10] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:31:59.210+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-10] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:32:00.344+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-1] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getSales
+2026-02-02T00:32:00.345+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-1] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getSales
+2026-02-02T00:32:14.119+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-2] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getExpense
+2026-02-02T00:32:14.119+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-2] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getExpense
+2026-02-02T00:32:15.412+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-3] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getExpense
+2026-02-02T00:32:15.412+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-3] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getExpense
+2026-02-02T00:32:16.383+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-4] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getExpense
+2026-02-02T00:32:16.384+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-4] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getExpense
+2026-02-02T00:32:17.304+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-5] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getExpense
+2026-02-02T00:32:17.304+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-5] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getExpense
+2026-02-02T00:32:18.226+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-6] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getExpense
+2026-02-02T00:32:18.227+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-6] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getExpense
+2026-02-02T00:32:19.083+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-7] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getExpense
+2026-02-02T00:32:19.083+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-7] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getExpense
+2026-02-02T00:32:19.914+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-8] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getExpense
+2026-02-02T00:32:19.914+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-8] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getExpense
+2026-02-02T00:32:20.721+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-9] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getExpense
+2026-02-02T00:32:20.722+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-9] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getExpense
+2026-02-02T00:32:21.549+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-10] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getExpense
+2026-02-02T00:32:21.549+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-10] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getExpense
+2026-02-02T00:32:28.859+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-1] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getRevenue
+2026-02-02T00:32:28.859+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-1] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getRevenue
+2026-02-02T00:32:29.918+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-2] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getRevenue
+2026-02-02T00:32:29.918+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-2] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getRevenue
+2026-02-02T00:32:30.787+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-3] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getRevenue
+2026-02-02T00:32:30.787+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-3] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getRevenue
+2026-02-02T00:32:31.602+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-4] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getRevenue
+2026-02-02T00:32:31.602+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-4] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getRevenue
+2026-02-02T00:32:32.508+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-5] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getRevenue
+2026-02-02T00:32:32.508+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-5] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getRevenue
+2026-02-02T00:32:33.429+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-6] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getRevenue
+2026-02-02T00:32:33.430+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-6] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getRevenue
+2026-02-02T00:32:34.312+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-7] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getRevenue
+2026-02-02T00:32:34.312+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-7] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getRevenue
+2026-02-02T00:32:35.088+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-8] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getRevenue
+2026-02-02T00:32:35.088+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-8] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getRevenue
+2026-02-02T00:32:35.977+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-9] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getRevenue
+2026-02-02T00:32:35.977+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-9] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getRevenue
+2026-02-02T00:32:36.961+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-10] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getRevenue
+2026-02-02T00:32:36.961+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-10] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getRevenue
+2026-02-02T00:32:37.849+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-1] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getRevenue
+2026-02-02T00:32:37.849+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-1] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getRevenue
+2026-02-02T00:32:38.649+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-2] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getRevenue
+2026-02-02T00:32:38.649+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-2] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getRevenue
+2026-02-02T00:32:39.517+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-3] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getRevenue
+2026-02-02T00:32:39.518+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-3] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getRevenue
+2026-02-02T00:32:40.350+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-4] com.jrd.controller.JrdController         : inside RestController : com.jrd.controller.JrdController Api : /getRevenue
+2026-02-02T00:32:40.350+05:30  INFO 20964 --- [JavaReactDashBoard] [http-nio-8080-exec-4] com.jrd.service.JrdServiceImpl           : inside Service : JrdServiceImpl method : getRevenue
+2026-02-02T00:35:09.011+05:30  INFO 20964 --- [JavaReactDashBoard] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 1 deletion, 0 modifications)
+2026-02-02T00:35:09.019+05:30  INFO 20964 --- [JavaReactDashBoard] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-02T00:35:09.208+05:30  INFO 20964 --- [JavaReactDashBoard] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-02-02T00:35:09.215+05:30  INFO 20964 --- [JavaReactDashBoard] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-02T00:35:09.225+05:30  WARN 20964 --- [JavaReactDashBoard] [Thread-1] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-240]
+2026-02-02T00:35:09.226+05:30  INFO 20964 --- [JavaReactDashBoard] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-02T00:35:09.230+05:30  INFO 20964 --- [JavaReactDashBoard] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-02-02T00:35:09.380+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : Starting JavaReactDashBoardApplication using Java 17.0.11 with PID 20964 (D:\Java UI Repository\JavaReactDashBoard\target\classes started by O BHARGAVA REDDY in D:\Java UI Repository\JavaReactDashBoard)
+2026-02-02T00:35:09.381+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-02-02T00:35:09.646+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-02T00:35:09.653+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 3 ms. Found 0 JPA repository interfaces.
+2026-02-02T00:35:09.790+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-02-02T00:35:09.792+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-02T00:35:09.793+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-02-02T00:35:09.859+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 473 ms
+2026-02-02T00:35:09.923+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-02-02T00:35:09.930+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:de44981f-6100-4336-b135-514b9091ad05 user=SA
+2026-02-02T00:35:09.930+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-02-02T00:35:09.932+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-02-02T00:35:09.991+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-02T00:35:09.992+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:de44981f-6100-4336-b135-514b9091ad05]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: DE44981F-6100-4336-B135-514B9091AD05/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-02T00:35:10.012+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-02T00:35:10.014+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-02T00:35:10.041+05:30  WARN 20964 --- [JavaReactDashBoard] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'jrdController' defined in file [D:\Java UI Repository\JavaReactDashBoard\target\classes\com\jrd\controller\JrdController.class]: Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'com.jrd.service.JrdService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+2026-02-02T00:35:10.042+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-02T00:35:10.043+05:30  WARN 20964 --- [JavaReactDashBoard] [restartedMain] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-240]
+2026-02-02T00:35:10.043+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-02-02T00:35:10.084+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-02-02T00:35:10.085+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-02-02T00:35:10.094+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-02-02T00:35:10.126+05:30 ERROR 20964 --- [JavaReactDashBoard] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 0 of constructor in com.jrd.controller.JrdController required a bean of type 'com.jrd.service.JrdService' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'com.jrd.service.JrdService' in your configuration.
+
+2026-02-02T00:35:11.586+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : Starting JavaReactDashBoardApplication using Java 17.0.11 with PID 20964 (D:\Java UI Repository\JavaReactDashBoard\target\classes started by O BHARGAVA REDDY in D:\Java UI Repository\JavaReactDashBoard)
+2026-02-02T00:35:11.586+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-02-02T00:35:11.788+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-02T00:35:11.793+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 2 ms. Found 0 JPA repository interfaces.
+2026-02-02T00:35:11.881+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-02-02T00:35:11.882+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-02T00:35:11.883+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-02-02T00:35:11.908+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 319 ms
+2026-02-02T00:35:11.952+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-02-02T00:35:11.954+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection conn12: url=jdbc:h2:mem:85cc559c-def0-4585-9390-12950017a3ba user=SA
+2026-02-02T00:35:11.955+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-02-02T00:35:11.956+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-02-02T00:35:12.008+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-02T00:35:12.010+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:85cc559c-def0-4585-9390-12950017a3ba]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: 85CC559C-DEF0-4585-9390-12950017A3BA/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-02T00:35:12.037+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-02T00:35:12.038+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-02T00:35:12.103+05:30  WARN 20964 --- [JavaReactDashBoard] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-02T00:35:12.241+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:85cc559c-def0-4585-9390-12950017a3ba'
+2026-02-02T00:35:12.268+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/api'
+2026-02-02T00:35:12.272+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : Started JavaReactDashBoardApplication in 0.717 seconds (process running for 273.055)
+2026-02-02T00:35:12.274+05:30  INFO 20964 --- [JavaReactDashBoard] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-02-02T00:35:37.925+05:30  INFO 20964 --- [JavaReactDashBoard] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-02T00:35:38.070+05:30  INFO 20964 --- [JavaReactDashBoard] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-02-02T00:35:38.074+05:30  INFO 20964 --- [JavaReactDashBoard] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-02T16:23:27.270+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : Starting JavaReactDashBoardApplication using Java 17.0.11 with PID 8144 (D:\Java UI Repository\JavaReactDashBoard\target\classes started by O BHARGAVA REDDY in D:\Java UI Repository\JavaReactDashBoard)
+2026-02-02T16:23:27.291+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-02-02T16:23:27.392+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-02T16:23:27.394+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-02-02T16:23:28.312+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-02T16:23:28.359+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 27 ms. Found 0 JPA repository interfaces.
+2026-02-02T16:23:29.078+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-02-02T16:23:29.100+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-02T16:23:29.100+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-02-02T16:23:29.180+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1785 ms
+2026-02-02T16:23:29.361+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-02T16:23:29.651+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:5623f416-cda0-421b-a726-d090bb1582ef user=SA
+2026-02-02T16:23:29.654+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-02T16:23:29.702+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-02-02T16:23:29.799+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.1.Final
+2026-02-02T16:23:30.672+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-02T16:23:30.807+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:5623f416-cda0-421b-a726-d090bb1582ef]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: 5623F416-CDA0-421B-A726-D090BB1582EF/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-02T16:23:31.415+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-02T16:23:31.428+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-02T16:23:31.527+05:30  WARN 8144 --- [JavaReactDashBoard] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-02T16:23:31.952+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:5623f416-cda0-421b-a726-d090bb1582ef'
+2026-02-02T16:23:32.050+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/api'
+2026-02-02T16:23:32.059+05:30  INFO 8144 --- [JavaReactDashBoard] [restartedMain] com.jrd.JavaReactDashBoardApplication    : Started JavaReactDashBoardApplication in 5.85 seconds (process running for 8.518)
+2026-02-02T17:48:37.562+05:30  INFO 8144 --- [JavaReactDashBoard] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-02T17:48:37.741+05:30  INFO 8144 --- [JavaReactDashBoard] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-02-02T17:48:37.754+05:30  INFO 8144 --- [JavaReactDashBoard] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-02T17:48:37.777+05:30  WARN 8144 --- [JavaReactDashBoard] [SpringApplicationShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-240]
+2026-02-02T17:48:37.779+05:30  INFO 8144 --- [JavaReactDashBoard] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-02T17:48:37.786+05:30  INFO 8144 --- [JavaReactDashBoard] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
